@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lección 5 – Cómo estudiar la Biblia | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f9; padding:20px; position:relative }
+    h1 { text-align:center; color:#2c3e50 }
+    .versiculo {
+      background:#fff; border-left:5px solid #34495e;
+      padding:15px; margin-bottom:20px; font-style:italic
+    }
+    .boton, .sub-boton, .volver {
+      display:flex; align-items:center; gap:10px; width:100%;
+      padding:15px; margin:10px 0; font-size:16px;
+      background:#3498db; color:#fff; border:none;
+      border-radius:8px; cursor:pointer; text-align:left
+    }
+    .sub-boton{ background:#27ae60 }
+    .volver{ background:#7f8c8d }
+    .boton:hover, .sub-boton:hover, .volver:hover{ opacity:.9 }
+    .contenido, .sub-contenido{
+      display:none; padding:15px; background:#fff;
+      border:2px solid #2980b9; border-radius:8px; margin-bottom:20px
+    }
+    .color-dot{ width:14px; height:14px; border-radius:50%; display:inline-block }
+    .dot-yellow{ background:yellow }
+    .dot-blue{ background:navy }
+    .dot-green{ background:green }
+    .dot-red{ background:red }
+    ul{ margin-top:10px }
+    .marca{ position:fixed; bottom:10px; right:20px; color:#888; font-weight:bold }
+    .ejemplo{ color:#555; font-style:italic; margin-top:8px }
+    .desarrollo{ margin-top:6px; color:#333; font-size:14px }
+    .nota{ font-size:13px; color:#555; margin-top:8px }
+  </style>
+</head>
+<body>
+  <h1>Lección 5: Cómo estudiar la Biblia – Guía Interactiva MEAC</h1>
+
+  <div class="versiculo">
+    “Así será mi palabra que sale de mi boca, no volverá a mí vacía, antes hará lo que yo quiero, y prosperará en lo que le ordené”.<br/>
+    <strong>Isaías 55:11</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')">
+      <span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón
+    </button>
+    <button class="boton" onclick="mostrarSeccion('explora')">
+      <span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra
+    </button>
+    <button class="boton" onclick="mostrarSeccion('aplica')">
+      <span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios
+    </button>
+    <button class="boton" onclick="mostrarSeccion('crea')">
+      <span class="color-dot dot-red"></span> CREA – Comparte y testifica
+    </button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> Si tuvieras que evaluar tu relación con la Biblia hoy, ¿dirías que es constante, superficial o muy esporádica? ¿Qué revela eso sobre tu comunión con Dios?</p>
+    <p class="ejemplo">Ejemplo 1: “Diría que es irregular; leo cuando tengo tiempo, y eso muestra que necesito reorganizar mis prioridades.”</p>
+    <p class="ejemplo">Ejemplo 2: “A veces leo por costumbre, pero no siempre dejo que la Palabra me hable con profundidad.”</p>
+  </div>
+
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica:</strong> El maestro invita a que cada persona complete dos frases breves: “Cuando estudio bien la Biblia, noto que…” y “Cuando la descuido, mi vida espiritual…”. Todos participan en el mismo grupo, sin dividirse, escuchando con respeto.</p>
+    <p class="ejemplo">Ejemplo 1: “Cuando estudio bien la Biblia, noto más paz y claridad para decidir.”</p>
+    <p class="ejemplo">Ejemplo 2: “Cuando la descuido, mi vida espiritual se vuelve más débil y distraída.”</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Juan 15:1–8<br/>
+      <span class="desarrollo">Jesús enseña que la vida espiritual depende de permanecer en Él como el sarmiento en la vid. Estudiar la Biblia no es solo adquirir información, sino permanecer unidos a Cristo para dar fruto.</span><br/>
+
+      Marcos 1:35<br/>
+      <span class="desarrollo">Jesús apartaba tiempo y lugar para estar a solas con su Padre. La lección enseña que una relación viva con Dios necesita momentos intencionales y prioritarios de comunión.</span><br/>
+
+      1 Crónicas 16:11<br/>
+      <span class="desarrollo">Buscar al Señor y su poder continuamente muestra que la comunión con Dios no es un acto ocasional, sino una búsqueda perseverante.</span><br/>
+
+      Salmo 119:105<br/>
+      <span class="desarrollo">La Palabra de Dios es lámpara y lumbrera. La Biblia no solo ilumina doctrinas, sino también el camino concreto de la vida diaria.</span><br/>
+
+      Isaías 50:4<br/>
+      <span class="desarrollo">Dios da palabra al cansado. Quien estudia la Biblia recibe alimento para sí mismo y también aprende a compartir ánimo y esperanza con otros.</span><br/>
+
+      Isaías 55:1–13<br/>
+      <span class="desarrollo">Dios invita a venir, escuchar y recibir gratuitamente. Su Palabra no vuelve vacía; produce fruto, transformación y cumplimiento de su propósito en quienes la reciben con fe.</span><br/>
+
+      Salmo 119:103–104<br/>
+      <span class="desarrollo">La Palabra es dulce como miel y da entendimiento. La Biblia no solo confronta; también deleita el alma y desarrolla discernimiento espiritual.</span><br/>
+
+      2 Timoteo 3:15–17<br/>
+      <span class="desarrollo">La Escritura hace sabio para salvación, corrige, enseña e instruye. El estudio bíblico profundo forma el carácter y equipa para toda buena obra.</span>
+    </p>
+    <p class="nota">Sugerencia: lean los textos en voz alta y pidan que cada persona diga una palabra clave: “permanecer”, “tiempo”, “buscar”, “lámpara”, “dulce”, “fruto”, “sabiduría”.</p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>Según Juan 15:1–8, ¿por qué estudiar la Biblia está ligado a “permanecer” en Cristo y no solo a leer información religiosa?</li>
+      <p class="ejemplo">Ejemplo 1: “Porque la Biblia debe mantenerme unido a Jesús, no solo darme datos bíblicos.”</p>
+      <p class="ejemplo">Ejemplo 2: “Si no permanezco en Cristo, puedo conocer textos y aun así no dar fruto.”</p>
+
+      <li>¿Qué enseña Marcos 1:35 acerca del tiempo y el lugar para la comunión con Dios? ¿Qué ajustes prácticos necesitarías hacer en tu rutina?</li>
+      <p class="ejemplo">Ejemplo 1: “Necesito apartar un momento fijo antes de empezar el día, como Jesús lo hacía.”</p>
+      <p class="ejemplo">Ejemplo 2: “Debo buscar un lugar más tranquilo, porque mis distracciones me roban concentración.”</p>
+
+      <li>Isaías 55:1–13 muestra que Dios invita, desafía y promete. ¿Qué parte de ese llamado sientes más personal para ti hoy: venir, escuchar, dejar el mal camino o confiar en la eficacia de su Palabra?</li>
+      <p class="ejemplo">Ejemplo 1: “Siento que Dios me llama a escuchar mejor y no solo a leer por cumplir.”</p>
+      <p class="ejemplo">Ejemplo 2: “Necesito creer más que su Palabra sí puede transformar áreas donde llevo años luchando.”</p>
+
+      <li>¿Qué te enseñan Salmo 119:103–104 y Hebreos 4:12 sobre el equilibrio entre la dulzura y la confrontación de la Biblia?</li>
+      <p class="ejemplo">Ejemplo 1: “La Biblia me consuela, pero también me revela lo que debo cambiar.”</p>
+      <p class="ejemplo">Ejemplo 2: “Es dulce cuando recibo promesas, y cortante cuando muestra mis intenciones ocultas.”</p>
+
+      <li>La lección habla de orar, leer y escribir, y compartir con otros. ¿Cuál de esos hábitos necesitas fortalecer más para que tu estudio bíblico sea más profundo y transformador?</li>
+      <p class="ejemplo">Ejemplo 1: “Necesito escribir más, porque eso me ayudaría a pensar y recordar mejor lo que Dios me mostró.”</p>
+      <p class="ejemplo">Ejemplo 2: “Debo compartir más con otros, porque al explicar lo aprendido también yo mismo crezco.”</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Qué obstáculo real te está impidiendo estudiar la Biblia con más profundidad: falta de tiempo, distracciones, desánimo, rutina o falta de método? ¿Qué cambio concreto podrías iniciar esta semana?</p>
+    <p class="ejemplo">Ejemplo 1: “La mayor barrera son las distracciones; voy a dejar el celular lejos durante mi devocional.”</p>
+    <p class="ejemplo">Ejemplo 2: “Me falta método; voy a empezar leyendo, subrayando y anotando una idea práctica cada día.”</p>
+  </div>
+
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración guiada:</strong><br/>
+      1) Cada persona piensa en silencio en un cambio concreto que necesita hacer en su vida devocional.<br/>
+      2) Luego, quienes deseen oran brevemente comenzando con: “Señor, ayúdame a buscarte mejor por medio de tu Palabra en…”.<br/>
+      3) El maestro cierra pidiendo hambre espiritual, disciplina y gozo en el estudio de la Biblia.</p>
+    <p class="ejemplo">Ejemplo 1: “Señor, ayúdame a buscarte mejor por medio de tu Palabra en las primeras horas del día.”</p>
+    <p class="ejemplo">Ejemplo 2: “Señor, ayúdame a buscarte mejor por medio de tu Palabra cuando estoy cansado y sin ánimo.”</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Esta semana, aparta diariamente un tiempo y un lugar para estudiar la Biblia. Usa un método sencillo: ora, lee, subraya una idea, escribe una aplicación y compártela con alguien.</p>
+    <p class="ejemplo">Ejemplo 1: “Cada mañana leeré un pasaje, escribiré una idea y la compartiré con un familiar.”</p>
+    <p class="ejemplo">Ejemplo 2: “Antes de dormir, repasaré un texto, oraré por él y enviaré una reflexión breve a un amigo.”</p>
+  </div>
+
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad grupal:</strong><br/>
+      El maestro invita a que el grupo construya oralmente una declaración breve sobre cómo desean estudiar la Biblia de ahora en adelante. Cada persona aporta una frase comenzando con: “Queremos estudiar la Biblia…”. Luego todos repiten la declaración final juntos.</p>
+    <p class="ejemplo">Ejemplo 1: “Queremos estudiar la Biblia con humildad, oración y disposición para obedecer.”</p>
+    <p class="ejemplo">Ejemplo 2: “Queremos estudiar la Biblia no solo para saber más, sino para conocer mejor a Dios y crecer en Él.”</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='none';
+      document.getElementById(id).style.display='block';
+    }
+    function mostrarDetalle(id){
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display='none');
+      document.getElementById(id).style.display='block';
+    }
+    function volverInicio(){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='block';
+    }
+    function ocultarTodo(){
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display='none');
+    }
+  </script>
+</body>
+</html>
